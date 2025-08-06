@@ -33,7 +33,7 @@
                 margin-left: 16rem;
             }
         }
-        
+
         /* Modern Animations */
         @keyframes fadeInUp {
             from {
@@ -45,7 +45,7 @@
                 transform: translateY(0);
             }
         }
-        
+
         @keyframes slideInRight {
             from {
                 opacity: 0;
@@ -56,40 +56,40 @@
                 transform: translateX(0);
             }
         }
-        
+
         .animate-fadeInUp {
             animation: fadeInUp 0.6s ease-out;
         }
-        
+
         .animate-slideInRight {
             animation: slideInRight 0.4s ease-out;
         }
-        
+
         /* Glassmorphism Effects */
         .glass {
             background: rgba(255, 255, 255, 0.25);
             backdrop-filter: blur(10px);
             border: 1px solid rgba(255, 255, 255, 0.18);
         }
-        
+
         /* Modern Shadow Effects */
         .shadow-modern {
             box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
         }
-        
+
         .shadow-modern-lg {
             box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
         }
-        
+
         /* Hover Glow Effects */
         .hover-glow {
             transition: all 0.3s ease;
         }
-        
+
         .hover-glow:hover {
             box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
         }
-        
+
         /* Modern Loading Spinner */
         .spinner {
             width: 20px;
@@ -99,27 +99,27 @@
             border-radius: 50%;
             animation: spin 1s linear infinite;
         }
-        
+
         @keyframes spin {
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-        
+
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 6px;
         }
-        
+
         ::-webkit-scrollbar-track {
             background: #f1f1f1;
             border-radius: 10px;
         }
-        
+
         ::-webkit-scrollbar-thumb {
             background: linear-gradient(45deg, #667eea, #764ba2);
             border-radius: 10px;
         }
-        
+
         ::-webkit-scrollbar-thumb:hover {
             background: linear-gradient(45deg, #5a6fd8, #6a4190);
         }
@@ -152,6 +152,41 @@
                             </svg>
                             Dashboard
                         </a>
+
+                        <!-- Breakdown -->
+                        <a href="#" class="group flex items-center px-4 py-3 text-sm font-medium rounded-lg text-blue-100 hover:bg-white hover:bg-opacity-10 hover:text-white transition-colors duration-200">
+                            <svg class="mr-3 h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                            Breakdown
+                        </a>
+
+                        <!-- Stasiun -->
+                        <a href="#" class="group flex items-center px-4 py-3 text-sm font-medium rounded-lg text-blue-100 hover:bg-white hover:bg-opacity-10 hover:text-white transition-colors duration-200">
+                            <svg class="mr-3 h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                            Stasiun
+                        </a>
+
+                        <!-- Mesin Dropdown -->
+                        <div class="relative">
+                            <button id="mesin-menu-button" class="group w-full flex items-center px-4 py-3 text-sm font-medium rounded-lg text-blue-100 hover:bg-white hover:bg-opacity-10 hover:text-white transition-colors duration-200">
+                                <svg class="mr-3 h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span>Mesin</span>
+                                <svg id="mesin-menu-arrow" class="ml-auto h-5 w-5 transform transition-transform duration-200" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                                </svg>
+                            </button>
+                            <div id="mesin-menu" class="hidden mt-1 space-y-1 pl-9">
+                                <a href="#" class="block px-4 py-2 text-sm text-blue-100 rounded-lg hover:bg-white hover:bg-opacity-10 hover:text-white">Daftar Mesin</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-blue-100 rounded-lg hover:bg-white hover:bg-opacity-10 hover:text-white">Daftar Sparepart</a>
+                            </div>
+                        </div>
 
                         <!-- User Management -->
                         @permission('users.view')
@@ -227,7 +262,7 @@
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                                     </svg>
                                 </button>
-                                
+
                                 <!-- Breadcrumb -->
                                 <nav class="ml-4 md:ml-0">
                                     <ol class="flex items-center space-x-2 text-sm">
@@ -397,10 +432,10 @@
     @endauth
 
     @livewireScripts
-    
+
     <!-- SweetAlert2 for modern alerts -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    
+
     <script>
         // Modern Alert System
         window.showAlert = function(type, title, text, options = {}) {
@@ -413,7 +448,7 @@
                 confirmButtonText: 'OK',
                 ...options
             };
-            
+
             return Swal.fire(config);
         };
 
@@ -520,6 +555,24 @@
                 }
             });
         }
+    </script>
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/gh/livewire/turbolinks@v0.1.x/dist/livewire-turbolinks.js" data-turbolinks-eval="false" data-turbo-eval="false"></script>
+@stack('scripts')
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const mesinMenuButton = document.getElementById('mesin-menu-button');
+        const mesinMenu = document.getElementById('mesin-menu');
+        const mesinMenuArrow = document.getElementById('mesin-menu-arrow');
+
+        if (mesinMenuButton) {
+            mesinMenuButton.addEventListener('click', function () {
+                mesinMenu.classList.toggle('hidden');
+                mesinMenuArrow.classList.toggle('rotate-180');
+            });
+        }
+    });
     </script>
 </body>
 </html>
